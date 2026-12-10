@@ -1,1 +1,6 @@
-
+{
+  "last_updated": "2026-12-10",
+  "status": "Connection Active",
+  "predicted_price": 150.00,
+  "model_used": "Pending ML Model"
+}
